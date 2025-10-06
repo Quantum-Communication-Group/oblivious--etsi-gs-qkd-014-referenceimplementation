@@ -1,29 +1,27 @@
-![build workflow](https://github.com/cybermerqury/etsi-gs-qkd-014-referenceimplementation/actions/workflows/build.yml/badge.svg)
-
 # Description
 
 This project provides a reference implementation to the
 [ETSI GS QKD 014 v1.1.1](https://www.etsi.org/deliver/etsi_gs/QKD/001_099/014/01.01.01_60/gs_QKD014v010101p.pdf)
 standard.
 
-# This fork - changes
-This version changes the source code in order to simulate the creation of [oblivious keys](https://www.mdpi.com/2076-3417/10/12/4080).
-Note that, in a multicast scenario, all the slave SAEs have different oblivious keys with a distinct relationship with the original key.
+# About this fork
+
+This version extends [Merqury's implementation](https://github.com/cybermerqury/etsi-gs-qkd-014-referenceimplementation) to enable the creation and retrieval of [oblivious keys](https://www.mdpi.com/2076-3417/10/12/4080).
+
+Note that the ETSI GS QKD 014 standard does not support oblivious keys.  
 
 # Installation
 
 ## Reference OS
 
 ```
-Ubuntu 22.04.1 LTS
+Ubuntu 24.04.1 LTS
 Pop!_OS 22.04 LTS
 ```
 
-This implementation has been developed and tested on Ubuntu 22.04.1 LTS and Pop!_OS 22.04 LTS.
+This implementation has been developed and tested on Ubuntu 24.04.1 LTS and Pop!_OS 22.04 LTS.
 While no OS specific components are present in this implementation, no
 guarantees are made that it works on other OSs.
-If you encounter issues deploying this implementation on another OS, reach out
-and we will try our best to make it work on your setup.
 
 ## Requirements
 
@@ -294,6 +292,7 @@ Retrieves the decryption keys with IDs `XXX`, `YYY`, `ZZZ` and so on.
 # License
 
 © 2023 Merqury Cybersecurity Ltd.
+© 2025 IT - Instituto de Telecomunicações 
 
 This project is licensed under the
 [GNU Affero General Public License v3.0 only](https://www.gnu.org/licenses/agpl-3.0.txt).
